@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { moneyAndLove as post } from "@/lib/blogs";
 
@@ -53,6 +54,16 @@ export default function MoneyAndLovePage() {
             Half and double the reference wealth both give 2.5 units of attention.
             But the modeled share of genuine affection flips from 80% to 20%.
           </p>
+          <figure className="mx-auto max-w-lg pt-2">
+            <Image
+              src="/blogs/attention-identification.png"
+              alt="Two stacked bars with the same total of 2.5 units. At half reference wealth, 80% is modeled affection; at double reference wealth, 20% is modeled affection. No empirical data."
+              width={1080}
+              height={1350}
+              sizes="(max-width: 640px) 100vw, 512px"
+              className="h-auto w-full rounded-lg border border-border"
+            />
+          </figure>
           <p className="text-sm text-muted-foreground">
             Completely made-up assumptions, real algebra, zero data. Please don&apos;t go broke on my account.
           </p>
