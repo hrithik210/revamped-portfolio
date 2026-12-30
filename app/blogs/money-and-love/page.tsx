@@ -64,6 +64,9 @@ export default function MoneyAndLovePage() {
               className="h-auto w-full rounded-lg border border-border"
             />
           </figure>
+          <p className="font-semibold text-foreground">
+            The ledger balances, but the auditor cannot tell who likes you.
+          </p>
           <p className="text-sm text-muted-foreground">
             Completely made-up assumptions, real algebra, zero data. Please don&apos;t go broke on my account.
           </p>
