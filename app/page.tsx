@@ -3,6 +3,7 @@ import ProjectsSection from "@/components/ProjectsSection";
 import TechStackSection from "@/components/TechStackSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import ContactSection from "@/components/ContactSection";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -25,6 +26,16 @@ export default function Home() {
           </div>
         </section>
         
+        <section className="px-6 py-12">
+          <div className="container mx-auto">
+            <div className="mb-5 flex items-center justify-between gap-4">
+              <h2 className="text-2xl font-bold tracking-tight">Blogs</h2>
+              <Link href="/blogs" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
+                All posts →
+              </Link>
+            </div>
+          </div>
+        </section>
         <ContactSection />
       </div>
       
