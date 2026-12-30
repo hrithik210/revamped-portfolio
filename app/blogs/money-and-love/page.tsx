@@ -6,6 +6,21 @@ import { moneyAndLove as post } from "@/lib/blogs";
 export const metadata: Metadata = {
   title: `${post.title} | Hrithik`,
   description: post.description,
+  openGraph: {
+    title: post.title,
+    description: post.description,
+    type: "article",
+    url: "https://hrithik.tech/blogs/money-and-love",
+    publishedTime: post.date,
+    images: [
+      {
+        url: "https://hrithik.tech/blogs/attention-identification.png",
+        width: 1080,
+        height: 1350,
+        alt: "Same attention. Different balance sheets. Illustrative satirical model.",
+      },
+    ],
+  },
 };
 
 export default function MoneyAndLovePage() {
