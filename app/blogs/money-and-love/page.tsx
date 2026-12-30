@@ -1,0 +1,50 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { moneyAndLove as post } from "@/lib/blogs";
+
+export const metadata: Metadata = {
+  title: `${post.title} | Hrithik`,
+  description: post.description,
+};
+
+export default function MoneyAndLovePage() {
+  return (
+    <main className="mx-auto min-h-screen max-w-3xl px-6 py-14 sm:py-24">
+      <Link href="/blogs" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
+        ← All blogs
+      </Link>
+
+      <article className="mt-10">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-mono text-muted-foreground">
+          <span className="rounded-full border border-accent/40 px-3 py-1 text-accent">Satire</span>
+          <time dateTime={post.date}>{post.displayDate}</time>
+          <span>{post.readingTime}</span>
+        </div>
+        <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+          {post.title}
+        </h1>
+
+        <div className="mt-9 space-y-5 text-base leading-relaxed text-foreground/90 sm:text-lg">
+          <p>
+            I had a stupid thought: what if money and love are inversely proportional?
+            Naturally, I turned it into an equation.
+          </p>
+          <p>
+            Let M be your wealth (M &gt; 0), L be genuine love, and k be a positive emotional
+            constant I just made up.
+          </p>
+          <div className="rounded-xl border border-border bg-card px-4 py-6 text-center font-mono text-xl text-foreground sm:text-2xl">
+            L = k / M &nbsp; ⇒ &nbsp; ML = k
+          </div>
+          <p>
+            Double the money, halve the love. At M = 0, the equation is undefined.
+            Apparently even mathematics has a minimum balance requirement.
+          </p>
+          <p className="text-sm text-muted-foreground">
+            Completely made-up assumptions, real algebra, zero data. Please don&apos;t go broke on my account.
+          </p>
+        </div>
+      </article>
+    </main>
+  );
+}
