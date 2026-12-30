@@ -40,6 +40,19 @@ export default function MoneyAndLovePage() {
             Double the money, halve the love. At M = 0, the equation is undefined.
             Apparently even mathematics has a minimum balance requirement.
           </p>
+          <p>
+            But having money might attract more attention. Suppose the wealth-induced part
+            grows as βM, with β &gt; 0. Then total attention is:
+          </p>
+          <div className="rounded-xl border border-border bg-card px-4 py-6 text-center font-mono text-xl text-foreground sm:text-2xl">
+            A(M) = k / M + βM
+          </div>
+          <p>
+            Measure wealth relative to √(k/β), and attention in units of √(kβ).
+            The normalized equation becomes a(x) = 1/x + x.
+            Half and double the reference wealth both give 2.5 units of attention.
+            But the modeled share of genuine affection flips from 80% to 20%.
+          </p>
           <p className="text-sm text-muted-foreground">
             Completely made-up assumptions, real algebra, zero data. Please don&apos;t go broke on my account.
           </p>
