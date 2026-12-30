@@ -114,7 +114,7 @@ export default function MoneyAndLovePage() {
           <p>As M → ∞, P(M) → 0. More attention, but a smaller proportion of genuine love. Call it romantic inflation. ∎</p>
 
           <p className="border-t border-border pt-5 text-sm leading-6 text-muted-foreground">
-            This is just me doing random bullshit. Please don&apos;t go broke on my account.
+            This is just me doing random bs. Please don&apos;t go broke on my account.
           </p>
         </div>
       </article>
